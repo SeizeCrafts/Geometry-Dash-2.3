@@ -9,7 +9,7 @@ A Mod That Improves Geometry Dash
 - GD Notifications
 ## Updates
 
-"Oh a ne geode/geometry dash update released surely this did too!" The mod wont instantly come out, might take few days, maybe a month, im just learning to make geode mods on iOS. Don't come at me.
+"Oh a new geode/geometry dash update released surely this did too!" The mod wont instantly come out, might take few days, maybe a month, im just learning to make geode mods on iOS. Don't come at me.
 ## Credits
 
 - Owner: Areskai2026
