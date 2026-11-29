@@ -1,0 +1,380 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "2.2091"
+	},
+	"id": "custom.geometry_dash_plus",
+	"name": "Geometry Dash +",
+	"version": "v3.2.0",
+	"developer": "GDPlusDev",
+	"description": "55+ features: Draggable Earth Floating Menu Button, Eclipse/MegaHack suite, BetterEdit/Tinker editor tools, Bypasses, and Coin Counter HUD.",
+	"settings": {
+		"title-floating": {
+			"name": "0. Floating Earth Button",
+			"type": "title"
+		},
+		"floating-btn": {
+			"name": "Draggable Floating Earth Button",
+			"description": "Shows a movable Earth button on screen like MegaHack/Eclipse Mobile.",
+			"type": "bool",
+			"default": true
+		},
+		"floating-btn-scale": {
+			"name": "Floating Button Size",
+			"description": "Adjusts the size of the draggable floating Earth button.",
+			"type": "float",
+			"default": 0.85,
+			"min": 0.4,
+			"max": 1.5,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05
+			}
+		},
+		"floating-btn-opacity": {
+			"name": "Floating Button Opacity",
+			"description": "Adjusts transparency of the floating button (50 to 255).",
+			"type": "int",
+			"default": 210,
+			"min": 50,
+			"max": 255
+		},
+
+		"title-gameplay": {
+			"name": "1. Gameplay & Cheats (Eclipse / MegaHack)",
+			"type": "title"
+		},
+		"noclip": {
+			"name": "Noclip",
+			"description": "Prevents player death on spikes and obstacles.",
+			"type": "bool",
+			"default": false
+		},
+		"noclip-accuracy-limit": {
+			"name": "Noclip Death Limit (0 = Infinite)",
+			"description": "Kills you if you exceed this many noclip deaths in one run.",
+			"type": "int",
+			"default": 0,
+			"min": 0,
+			"max": 100
+		},
+		"safe-mode": {
+			"name": "Safe Mode",
+			"description": "Blocks level completions, new bests, and orbs from saving.",
+			"type": "bool",
+			"default": false
+		},
+		"auto-safe-mode": {
+			"name": "Auto Safe Mode on Cheats",
+			"description": "Automatically enables Safe Mode when Noclip, Speedhack, or Jump Hack is active.",
+			"type": "bool",
+			"default": true
+		},
+		"speedhack": {
+			"name": "Speedhack Multiplier",
+			"description": "Adjusts game speed (1.0 = normal).",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05
+			}
+		},
+		"speedhack-audio": {
+			"name": "Speedhack Music Pitch",
+			"description": "Scales music speed/pitch along with Speedhack.",
+			"type": "bool",
+			"default": true
+		},
+		"jump-hack": {
+			"name": "Jump Hack (Infinite Jump)",
+			"description": "Allows jumping mid-air infinitely.",
+			"type": "bool",
+			"default": false
+		},
+		"no-spikes": {
+			"name": "Ignore Hazards / Spikes",
+			"description": "Disables hitbox collision on spike objects.",
+			"type": "bool",
+			"default": false
+		},
+		"no-mirror": {
+			"name": "No Mirror Portal",
+			"description": "Prevents screen flipping from mirror portals.",
+			"type": "bool",
+			"default": false
+		},
+		"auto-retry": {
+			"name": "Instant Auto-Retry",
+			"description": "Restarts the level immediately on death.",
+			"type": "bool",
+			"default": false
+		},
+		"fast-reset": {
+			"name": "Zero Reset Delay",
+			"description": "Removes the brief pause after hitting reset.",
+			"type": "bool",
+			"default": true
+		},
+
+		"title-practice": {
+			"name": "2. Practice Mode Tools",
+			"type": "title"
+		},
+		"practice-music": {
+			"name": "Practice Music Hack",
+			"description": "Plays the normal level song in Practice Mode.",
+			"type": "bool",
+			"default": true
+		},
+		"hide-checkpoints": {
+			"name": "Hide Practice Checkpoints",
+			"description": "Makes green practice checkpoint diamonds invisible.",
+			"type": "bool",
+			"default": false
+		},
+		"practice-pulse": {
+			"name": "Practice Music Sync",
+			"description": "Keeps background and object pulses synced in Practice Mode.",
+			"type": "bool",
+			"default": true
+		},
+		"auto-checkpoint-disable": {
+			"name": "Disable Auto-Checkpoints",
+			"description": "Stops Practice Mode from placing automatic checkpoints.",
+			"type": "bool",
+			"default": false
+		},
+
+		"title-player": {
+			"name": "3. Player & Trail Visuals",
+			"type": "title"
+		},
+		"hide-player": {
+			"name": "Hide Player Icon",
+			"description": "Makes your player invisible during gameplay.",
+			"type": "bool",
+			"default": false
+		},
+		"force-trail": {
+			"name": "Always Show Motion Trail",
+			"description": "Forces your regular wave/icon trail to stay visible.",
+			"type": "bool",
+			"default": false
+		},
+		"no-trail": {
+			"name": "Hide Motion Trail",
+			"description": "Completely hides the player motion trail.",
+			"type": "bool",
+			"default": false
+		},
+		"no-wave-pulse": {
+			"name": "No Wave Pulse",
+			"description": "Stops the wave trail from expanding with the music.",
+			"type": "bool",
+			"default": false
+		},
+		"wave-pulse-size": {
+			"name": "Wave Trail Thickness",
+			"description": "Custom thickness multiplier for the wave trail.",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 4.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.1
+			}
+		},
+		"no-respawn-blink": {
+			"name": "No Respawn Flash",
+			"description": "Disables the white blink effect when respawning.",
+			"type": "bool",
+			"default": false
+		},
+		"no-death-effect": {
+			"name": "No Death Explosion",
+			"description": "Disables the explosion particles when crashing.",
+			"type": "bool",
+			"default": false
+		},
+		"no-robot-fire": {
+			"name": "Hide Robot / Spider Boost Fire",
+			"description": "Hides the flame particles under Robot and Spider.",
+			"type": "bool",
+			"default": false
+		},
+
+		"title-world": {
+			"name": "4. World & Camera Visuals",
+			"type": "title"
+		},
+		"no-shake": {
+			"name": "No Camera Shake",
+			"description": "Disables all screen shake triggers.",
+			"type": "bool",
+			"default": false
+		},
+		"no-pulse": {
+			"name": "No Object / Orb Pulse",
+			"description": "Stops rings, orbs, and objects from pulsing to audio.",
+			"type": "bool",
+			"default": false
+		},
+		"no-particles": {
+			"name": "Disable World Particles",
+			"description": "Hides background and portal particles for higher FPS.",
+			"type": "bool",
+			"default": false
+		},
+		"no-bg-flash": {
+			"name": "Disable Background Flash",
+			"description": "Prevents sudden white/bright background flashes.",
+			"type": "bool",
+			"default": false
+		},
+		"hide-attempts": {
+			"name": "Hide Attempt Text",
+			"description": "Hides the large 'Attempt X' text in levels.",
+			"type": "bool",
+			"default": false
+		},
+		"hide-progress-bar": {
+			"name": "Hide Top Progress Bar",
+			"description": "Hides the green progress bar at the top of the screen.",
+			"type": "bool",
+			"default": false
+		},
+
+		"title-hud": {
+			"name": "5. Coin Counter & Eclipse HUD",
+			"type": "title"
+		},
+		"coin-hud": {
+			"name": "Coin Counter HUD",
+			"description": "Displays live collected coins in the top-left.",
+			"type": "bool",
+			"default": true
+		},
+		"hud-fps": {
+			"name": "HUD: Show FPS & Speed",
+			"description": "Displays live FPS and active speed multiplier.",
+			"type": "bool",
+			"default": true
+		},
+		"hud-attempts": {
+			"name": "HUD: Show Attempt Count",
+			"description": "Displays current level attempts in the top-left HUD.",
+			"type": "bool",
+			"default": true
+		},
+		"hud-jumps": {
+			"name": "HUD: Show Session Jumps",
+			"description": "Tracks total jumps/clicks in your current level session.",
+			"type": "bool",
+			"default": true
+		},
+		"hud-noclip-deaths": {
+			"name": "HUD: Show Noclip Deaths & Accuracy",
+			"description": "Displays noclip death count and accuracy %.",
+			"type": "bool",
+			"default": true
+		},
+		"hud-position": {
+			"name": "HUD: Show Player X/Y Coordinates",
+			"description": "Displays live player X and Y coordinates.",
+			"type": "bool",
+			"default": false
+		},
+		"hud-scale": {
+			"name": "HUD Text Scale",
+			"description": "Adjusts the size of the top-left HUD text.",
+			"type": "float",
+			"default": 0.6,
+			"min": 0.3,
+			"max": 1.2,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05
+			}
+		},
+		"hud-opacity": {
+			"name": "HUD Opacity",
+			"description": "Adjusts transparency of the HUD (50 to 255).",
+			"type": "int",
+			"default": 190,
+			"min": 50,
+			"max": 255
+		},
+
+		"title-bypass": {
+			"name": "6. Bypasses & Unlocks",
+			"type": "title"
+		},
+		"slider-limit": {
+			"name": "Slider Limit Bypass",
+			"description": "Allows values past standard slider boundaries.",
+			"type": "bool",
+			"default": true
+		},
+		"text-length": {
+			"name": "Text Length Bypass",
+			"description": "Removes character limits in text boxes.",
+			"type": "bool",
+			"default": true
+		},
+		"char-filter": {
+			"name": "Character Filter Bypass",
+			"description": "Allows any symbol in text input fields.",
+			"type": "bool",
+			"default": true
+		},
+		"copy-hack": {
+			"name": "Level Copy Bypass",
+			"description": "Enables the copy button on any online level.",
+			"type": "bool",
+			"default": true
+		},
+		"no-rate-limit": {
+			"name": "Comment / Search Delay Bypass",
+			"description": "Removes cooldown timers on comments and searches.",
+			"type": "bool",
+			"default": true
+		},
+
+		"title-editor": {
+			"name": "7. Level Editor (BetterEdit & Tinker)",
+			"type": "title"
+		},
+		"editor-zoom-unlock": {
+			"name": "Infinite Editor Zoom",
+			"description": "Zoom out to 0.01x and zoom in to 20.0x.",
+			"type": "bool",
+			"default": true
+		},
+		"editor-info-hud": {
+			"name": "Editor Live Stats HUD",
+			"description": "Shows live object count, layer, and zoom at the top.",
+			"type": "bool",
+			"default": true
+		},
+		"editor-free-scroll": {
+			"name": "Editor Free Scroll",
+			"description": "Removes camera boundary locks in the editor.",
+			"type": "bool",
+			"default": true
+		},
+		"editor-object-bypass": {
+			"name": "Editor Object Limit Bypass",
+			"description": "Removes the 40k/80k object cap restrictions.",
+			"type": "bool",
+			"default": true
+		},
+		"editor-hide-grid": {
+			"name": "Hide Editor Grid",
+			"description": "Hides grid lines while building.",
+			"type": "bool",
+			"default": false
+		},
