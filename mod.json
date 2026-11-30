@@ -7,7 +7,7 @@
 	"name": "Geometry Dash +",
 	"version": "v1.0.0",
 	"developer": "Areskai2026",
-	"description": "Geometry Dash + has 55+ new features to download, all you havve to do is install the mod!",
+	"description": "Geometry Dash + has 55+ new features to download, all you have to do is install the mod!",
 	"settings": {
 		"title-floating": {
 			"name": "0. Floating Earth Button",
@@ -378,3 +378,4 @@
 			"type": "bool",
 			"default": false
 		}
+	}
