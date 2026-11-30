@@ -271,4 +271,9 @@ class $modify(GDPlusPlayLayer, PlayLayer) {
         if (m_player2) m_player2->setVisible(!hidePlayer);
 
         // Hide Practice Checkpoints
-        if (m_checkpointArray && mod->getSettingValue<bool>("hide-checkpoints")) {
+        if (m_checkpointArray && mod->getSettingValue<bool>("hide-checkpoints"))    
+            }
+    }
+    };
+
+    
