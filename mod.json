@@ -2,10 +2,13 @@
 	"geode": "6.0.0",
 	"gd": {
 		"ios": "2.2091"
+		"win": "2.2091"
+		"mac": "2.2091"
+		"android": "2.2091"
 	},
 	"id": "areskai2026.geometry_dash_plus",
 	"name": "Geometry Dash +",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "Areskai2026",
 	"description": "Geometry Dash + has 55+ new features to download, all you have to do is install the mod!",
 	"settings": {
