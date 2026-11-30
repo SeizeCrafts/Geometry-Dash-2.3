@@ -61,7 +61,7 @@ public:
 
         // Default position: right side of screen
         if (g_floatingPos.x < 0.f || g_floatingPos.y < 0.f) {
-            g_floatingPos = {winSize.width - 32.f, winSize.height * 0.65f};
+            g_floatingPos = CCPoint (winSize.width - 32.f, winSize.height * 0.65f);
         }
 
         // Sleek Earth/Globe icon inside a dark circle (Eclipse style)
